@@ -1,0 +1,21 @@
+target/
+.idea/
+*.iml
+*.class
+*.log
+.DS_Store
+
+# Local DBs
+ecotrack.db
+*.sqbpro
+
+# Legacy (pre-Maven) layout kept locally
+/EcoTrackApp.java
+/Main.java
+/controller/
+/dao/
+/service/
+/util/
+/ui/
+/model/
+/lib/

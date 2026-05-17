@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="controller.LoginController"
+            prefWidth="1280"
+            prefHeight="720"
+            style="-fx-background-color: #F5F7FA;"
+            fx:id="rootPane">
+
+    <VBox prefWidth="500"
+          prefHeight="720"
+          style="-fx-background-color: #065F46;"
+          AnchorPane.leftAnchor="0"
+          AnchorPane.topAnchor="0"
+          AnchorPane.bottomAnchor="0"
+          spacing="20"
+          alignment="CENTER">
+
+        <Label text="EcoTrack"
+               style="-fx-text-fill: white; -fx-font-size: 42; -fx-font-weight: bold;"/>
+
+        <Label text="Track • Analyze • Reduce"
+               style="-fx-text-fill: #D1FAE5; -fx-font-size: 18;"/>
+
+        <Label text="Carbon Footprint Monitoring System"
+               style="-fx-text-fill: white; -fx-font-size: 20;"/>
+    </VBox>
+
+    <VBox prefWidth="420"
+          spacing="16"
+          alignment="CENTER"
+          style="-fx-background-color: white; -fx-background-radius: 15; -fx-padding: 40;"
+          AnchorPane.rightAnchor="160"
+          AnchorPane.topAnchor="150">
+
+        <Label text="Welcome Back"
+               style="-fx-font-size: 28; -fx-font-weight: bold; -fx-text-fill: #111827;"/>
+
+        <Label text="Login to your EcoTrack dashboard"
+               style="-fx-text-fill: #6B7280;"/>
+
+        <TextField fx:id="usernameField"
+                   promptText="Username"
+                   prefHeight="45"
+                   prefWidth="320"
+                   style="-fx-background-radius: 8;"/>
+
+        <PasswordField fx:id="passwordField"
+                       promptText="Password"
+                       prefHeight="45"
+                       prefWidth="320"
+                       style="-fx-background-radius: 8;"/>
+
+        <Button text="LOGIN"
+                prefWidth="320"
+                prefHeight="45"
+                onAction="#handleLogin"
+                style="-fx-background-color: #065F46;
+                       -fx-text-fill: white;
+                       -fx-font-size: 14;
+                       -fx-font-weight: bold;
+                       -fx-background-radius: 8;"/>
+
+        <Hyperlink text="Create an account"
+                   onAction="#goToRegister"
+                   style="-fx-text-fill: #065F46;"/>
+
+        <Label fx:id="messageLabel"
+               style="-fx-text-fill: #DC2626;"/>
+    </VBox>
+
+</AnchorPane>
+
